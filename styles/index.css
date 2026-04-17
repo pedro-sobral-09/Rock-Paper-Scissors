@@ -1,0 +1,62 @@
+@charset "UTF-8";
+
+/* default styles of all pages */
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Sekuya&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-title: Sekuya, arial;
+    --font-text: Oswald, arial;
+    --text-color: #DDE5EB;
+    --text-color2: #031E33;
+    --bg-color: #85A7C0;
+    --bg-color2: #4F7796;
+    --btn-color: #0C2A41;
+    --bg-container-color: #274D6B;
+    --btn-hover: #031E33;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-color);
+}
+
+#container {
+    font-family: var(--font-text);
+    background-color: var(--bg-container-color);
+    color: var(--text-color);
+    padding: 1.5em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+#container h1 {
+    font-family: var(--font-title);
+}
+
+#container hr {
+    width: 75%;
+}
+
+#container #btn-start {
+    padding: 1em;
+    font-size: 1em;
+    background-color: var(--btn-color);
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+#container #btn-start:hover {
+    background-color: var(--btn-hover);
+}

@@ -1,0 +1,71 @@
+@charset "UTF-8";
+
+/* default styles of all pages */
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Sekuya&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-title: Sekuya, arial;
+    --font-text: Oswald, arial;
+    --text-color: #DDE5EB;
+    --text-color2: #031E33;
+    --bg-color: #85A7C0;
+    --bg-color2: #4F7796;
+    --btn-color: #0C2A41;
+    --bg-container-color: #274D6B;
+    --btn-hover: #031E33;
+}
+
+#computer-choice,
+#winner {
+    font-size: 1.25em;
+}
+
+#player-choice {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+#player-choice button {
+    padding: 1em;
+    font-size: 2em;
+    background-color: var(--bg-color);
+}
+
+#player-choice button:hover {
+    background-color: var(--btn-hover);
+}
+
+#score {
+    width: 50%;
+    padding: 1em;
+    background-color: var(--bg-color2);
+    color: var(--text-color2);
+
+}
+
+#score h2 {
+    font-family: var(--font-title);
+}
+
+#score p {
+    font-size: 1em;
+}
+
+#reset {
+    padding: 1em;
+    cursor: pointer;
+    background-color: var(--btn-color);
+    color: var(--text-color);
+}
+
+#reset:hover {
+    background-color: var(--btn-hover);
+}
