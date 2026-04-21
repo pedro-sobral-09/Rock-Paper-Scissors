@@ -23,8 +23,9 @@
 }
 
 #computer-choice,
-#winner {
-    font-size: 1.25em;
+#winner,
+#player-choice-display {
+    font-size: 1.35em;
 }
 
 #player-choice {
